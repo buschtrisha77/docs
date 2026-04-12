@@ -15,7 +15,7 @@
     "github-slugger": "^2.0.0",
     "html-void-elements": "^2.0.1",
     "is-absolute-url": "^4.0.1",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.1.1",
     "mdast-util-to-string": "^1.1.0",
     "rehype-parse": "^7.0.1",
     "rehype-stringify": "^8.0.0",
